@@ -15,7 +15,7 @@ import java.util.Map;
 import java.util.UUID;
 
 public class CustomCapeModule extends ToggleableModule {
-    public static final String DEFAULT_REGISTRY_URL = "https://raw.githubusercontent.com/eclipxia/CustomCapes-Registry/main/capes.json";
+    public static final String DEFAULT_REGISTRY_URL = "https://raw.githubusercontent.com/eclipxia-rh-plugins/CustomCapes-Registry/main/capes.json";
 
     public static CustomCapeModule INSTANCE;
 
