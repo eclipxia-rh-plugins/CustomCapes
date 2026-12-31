@@ -12,7 +12,7 @@ Capes can be local (only you see them) or shared through a public registry, so o
 > Everything is client-side. Players without this plugin keep seeing your normal cape.
 > OptiFine users cannot see these capes either: OptiFine only loads capes from its own servers.
 
-Supported Minecraft versions: **1.21.4**, **1.21.11** and **26.2**.
+Supported Minecraft versions: **1.21.4**, **1.21.11**, **26.2** and **26.4.1**.
 
 ## Features
 
@@ -55,7 +55,7 @@ Shared code lives in `common/`, version specific code (`Compat`, `MixinPlayerInf
 Gradle needs Java 25.
 
 - `./gradlew buildAll` builds every version into `build/libs`
-- `./gradlew build-1.21.4`, `build-1.21.11` or `build-26.2` builds a single version
+- `./gradlew build-1.21.4`, `build-1.21.11`, `build-26.2` or `build-26.4.1` builds a single version
 - `./gradlew run-<mc>` starts a dev client (needs `rusherhack-loader.jar` in `lib/`; the first launch of a fresh run folder only migrates Rusherhack's folders, start it a second time to load the plugin)
 
 ## Credits
